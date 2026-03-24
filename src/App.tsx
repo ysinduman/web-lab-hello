@@ -48,40 +48,40 @@ function App() {
           <div className="project-grid">
             <article className="project-card">
               <div className="card-image-wrapper">
-                <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&q=80&w=400&h=200" alt="Oyun motoru arayüzü" />
+                <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&q=80&w=400&h=200" alt="2D Oyun ekranı" />
               </div>
-              <h3>Karanlık Orman - 2D Platform</h3>
-              <p>Lua kullanarak geliştirdiğim aksiyon-platform oyunu. Gelişmiş piksel sanatı, akıcı karakter mekanikleri ve zorlu bölüm tasarımları içerir.</p>
+              <h3>Flappy Bird Klonu</h3>
+              <p>C# kullanarak geliştirdiğim, klasik Flappy Bird oyun mekaniklerini barındıran basit bir 2D beceri oyunu. Temel fizik ve skor sistemi içerir.</p>
               <ul className="skill-tags">
-                <li>Lua</li>
-                <li>Oyun Geliştirme</li>
-                <li>Pixel Art</li>
-              </ul>
-            </article>
-
-            <article className="project-card">
-              <div className="card-image-wrapper">
-                <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&q=80&w=400&h=200" alt="C++ kod ekranı" />
-              </div>
-              <h3>Vortex Oyun Motoru</h3>
-              <p>C++ ile sıfırdan geliştirdiğim hafif siklet 3D render ve fizik motoru. Gelişmiş ışıklandırma ve katı cisim dinamiği (rigid body physics) sunar.</p>
-              <ul className="skill-tags">
-                <li>C++</li>
-                <li>OpenGL</li>
-                <li>Fizik Motoru</li>
-              </ul>
-            </article>
-
-            <article className="project-card">
-              <div className="card-image-wrapper">
-                <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=400&h=200" alt="Sunucu odası" />
-              </div>
-              <h3>Multiplayer Sunucu Altyapısı</h3>
-              <p>Java, C# ve SQL kullanarak tasarladığım ölçeklenebilir ve gerçek zamanlı çok oyunculu (multiplayer) sunucu mimarisi.</p>
-              <ul className="skill-tags">
-                <li>Java</li>
                 <li>C#</li>
-                <li>SQL</li>
+                <li>Oyun Geliştirme</li>
+                <li>2D Animasyon</li>
+              </ul>
+            </article>
+
+            <article className="project-card">
+              <div className="card-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&q=80&w=400&h=200" alt="Araba oyunu referansı" />
+              </div>
+              <h3>Traffic Racer Tarzı Oyun</h3>
+              <p>C# ile hazırladığım, sonsuz koşu (endless runner) tarzında küçük bir araba yarışı oyunu. Artan hız mekaniği ve engelden kaçma mantığı üzerine kurulu.</p>
+              <ul className="skill-tags">
+                <li>C#</li>
+                <li>Sonsuz Koşu</li>
+                <li>Oyun Döngüsü</li>
+              </ul>
+            </article>
+
+            <article className="project-card">
+              <div className="card-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=400&h=200" alt="Restoran arayüzü" />
+              </div>
+              <h3>Restoran Yönetimi Web Sitesi</h3>
+              <p>Bir restoran veya kafe için menüleri listeleyen, şık bir düzene sahip iletişim/hakkımızda bilgileri barındıran basit web sitesi tasarımı.</p>
+              <ul className="skill-tags">
+                <li>HTML / CSS</li>
+                <li>Web Tasarım</li>
+                <li>Önyüz (Frontend)</li>
               </ul>
             </article>
           </div>
