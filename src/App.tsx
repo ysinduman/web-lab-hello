@@ -1,6 +1,4 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+
 import './App.css'
 
 function App() {
@@ -11,7 +9,7 @@ function App() {
       </a>
 
       <header>
-        <span className="site-title">Abdülsamet Evlice</span>
+        <span className="site-title">Yasin Duman</span>
         <nav aria-label="Ana navigasyon">
           <ul>
             <li><a href="#hakkimda">Hakkımda</a></li>
@@ -26,19 +24,19 @@ function App() {
           <h2>Hakkımda</h2>
           <div className="about-content">
             <figure>
-              <img src="./assets/profil.jpg" alt="Abdülsamet Evlice profil fotoğrafı" />
+              <img src="./assets/profil.jpg" alt="Yasin Duman profil fotoğrafı" />
             </figure>
             <div>
               <p>
-                Merhaba! Ben Abdülsamet Evlice. Cloud ve DevOps alanı ile ilgileniyorum. Bu portföy sayfasında projelerimi ve iletişim bilgilerimi paylaşıyorum.
+                Merhaba, ben Yasin Duman. Kendimi özellikle oyun geliştirme ve yüksek performanslı backend teknolojileri (C++, C#, Java) alanında geliştiriyorum. Projelerimde temiz mimariye, performansa ve veri yönetimine (SQL) önem vererek oyunculara ve kullanıcılara en iyi deneyimi sunmayı hedefliyorum.
               </p>
               <ul className="skill-tags" role="list" aria-label="Beceri etiketleri">
-                <li>HTML5</li>
-                <li>CSS3</li>
-                <li>JavaScript</li>
-                <li>React</li>
-                <li>TypeScript</li>
-                <li>Git</li>
+                <li>Lua</li>
+                <li>Oyun Geliştirme</li>
+                <li>C++</li>
+                <li>Java</li>
+                <li>C#</li>
+                <li>SQL Geliştirme</li>
               </ul>
             </div>
           </div>
@@ -48,34 +46,41 @@ function App() {
           <h2>Projelerim</h2>
           <div className="project-grid">
             <article className="project-card">
-              <img src="https://via.placeholder.com/400x200?text=E-Ticaret+Sitesi" alt="E-Ticaret sitesi anasayfa ekran goruntusu" />
-              <h3>E-Ticaret Sitesi</h3>
-              <p>React ve Firebase kullanarak geliştirdiğim bir e-ticaret platformu. Ürün listeleme, sepet ve ödeme işlemleri içerir.</p>
+              <div className="card-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&q=80&w=400&h=200" alt="Oyun motoru arayüzü" />
+              </div>
+              <h3>Karanlık Orman - 2D Platform</h3>
+              <p>Lua kullanarak geliştirdiğim aksiyon-platform oyunu. Gelişmiş piksel sanatı, akıcı karakter mekanikleri ve zorlu bölüm tasarımları içerir.</p>
               <ul className="skill-tags">
-                <li>React</li>
-                <li>Firebase</li>
-                <li>CSS Modules</li>
+                <li>Lua</li>
+                <li>Oyun Geliştirme</li>
+                <li>Pixel Art</li>
               </ul>
             </article>
 
             <article className="project-card">
-              <img src="https://via.placeholder.com/400x200?text=Blog+Uygulamasi" alt="Blog uygulamasi yazi listesi gorunumu" />
-              <h3>Blog Uygulaması</h3>
-              <p>Node.js ve MongoDB ile geliştirdiğim bir blog uygulaması. Kullanıcılar yazı ekleyebilir, yorum yapabilir ve kategorilere göz atabilir.</p>
+              <div className="card-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&q=80&w=400&h=200" alt="C++ kod ekranı" />
+              </div>
+              <h3>Vortex Oyun Motoru</h3>
+              <p>C++ ile sıfırdan geliştirdiğim hafif siklet 3D render ve fizik motoru. Gelişmiş ışıklandırma ve katı cisim dinamiği (rigid body physics) sunar.</p>
               <ul className="skill-tags">
-                <li>Node.js</li>
-                <li>Express</li>
-                <li>MongoDB</li>
+                <li>C++</li>
+                <li>OpenGL</li>
+                <li>Fizik Motoru</li>
               </ul>
             </article>
 
             <article className="project-card">
-              <img src="https://via.placeholder.com/400x200?text=Portfoy+Sitesi" alt="Hava durumu uygulamasi arayuzu" />
-              <h3>Kişisel Portföy Sitesi</h3>
-              <p>HTML, CSS ve React kullanarak hazırladığım kişisel portföy sayfası. Projelerim, hakkımda bilgim ve iletişim formunu içerir.</p>
+              <div className="card-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=400&h=200" alt="Sunucu odası" />
+              </div>
+              <h3>Multiplayer Sunucu Altyapısı</h3>
+              <p>Java, C# ve SQL kullanarak tasarladığım ölçeklenebilir ve gerçek zamanlı çok oyunculu (multiplayer) sunucu mimarisi.</p>
               <ul className="skill-tags">
-                <li>React</li>
-                <li>CSS</li>
+                <li>Java</li>
+                <li>C#</li>
+                <li>SQL</li>
               </ul>
             </article>
           </div>
@@ -118,7 +123,7 @@ function App() {
       </main>
 
       <footer>
-        <p>© 2025 Abdülsamet Evlice</p>
+        <p>© 2025 Yasin Duman</p>
       </footer>
     </>
   )

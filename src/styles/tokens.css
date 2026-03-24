@@ -1,15 +1,15 @@
 :root {
     /* --- Renk Paleti --- */
-    --color-primary: #1E3A8A;
-    --color-secondary: #2563EB;
-    --color-accent: #7C3AED;
-    --color-bg: #FFFFFF;
-    --color-text: #1F2937;
-    --color-muted: #6B7280;
-    --color-surface: #F9FAFB;
-    --color-border: #E5E7EB;
-    --color-error: #DC2626;
-    --color-success: #16A34A;
+    --color-primary: #00FFCC; /* Neon cyan */
+    --color-secondary: #7C3AED; /* Vibrant purple */
+    --color-accent: #FF0055; /* Hot pink */
+    --color-bg: #0A0A0A; /* Deep dark background */
+    --color-text: #F3F4F6; /* Light grey text */
+    --color-muted: #9CA3AF;
+    --color-surface: #171717; /* Dark surface for cards */
+    --color-border: #262626; /* Subtle dark border */
+    --color-error: #EF4444;
+    --color-success: #10B981;
 
     /* --- Spacing (Bosluk) Skalasi --- */
     --space-xs: 0.25rem;
