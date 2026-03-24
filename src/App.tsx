@@ -28,15 +28,16 @@ function App() {
             </figure>
             <div>
               <p>
-                Merhaba, ben Yasin Duman. Kendimi özellikle oyun geliştirme ve yüksek performanslı backend teknolojileri (C++, C#, Java) alanında geliştiriyorum. Projelerimde temiz mimariye, performansa ve veri yönetimine (SQL) önem vererek oyunculara ve kullanıcılara en iyi deneyimi sunmayı hedefliyorum.
+                Merhaba, ben Yasin Duman. Fırat Üniversitesi'nde Yazılım Mühendisliği okuyorum.
+                Roblox Studio üzerinde Lua ile, ana akım sanal dünyalar için ise Unreal Engine ve C++ ile oyun geliştiriyorum. 
+                Ayrıca C# ve Java kullanarak sağlam yapıya sahip uygulama (App) geliştirmesi yapıyor; veri tabanı mimarilerini MySQL, PostgreSQL ve Microsoft SQL Server (MSSQL) ile kurguluyorum. Kullanıcı arayüzleri oluşturmak adına HTML ve CSS becerilerine de sahibim.
               </p>
               <ul className="skill-tags" role="list" aria-label="Beceri etiketleri">
-                <li>Lua</li>
-                <li>Oyun Geliştirme</li>
-                <li>C++</li>
-                <li>Java</li>
-                <li>C#</li>
-                <li>SQL Geliştirme</li>
+                <li>Roblox / Lua</li>
+                <li>Unreal Engine / C++</li>
+                <li>Java & C#</li>
+                <li>MySQL / PostgreSQL / MSSQL</li>
+                <li>HTML / CSS</li>
               </ul>
             </div>
           </div>

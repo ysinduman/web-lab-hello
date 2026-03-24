@@ -5,7 +5,8 @@ Vite + React + TypeScript ile oluşturulmuştur.
 
 ## Kişisel Bilgiler
 - Ad Soyad: Yasin Duman  
-- Hobiler: Oyun Geliştirme, Kodlama  
+- Üniversite / Bölüm: Fırat Üniversitesi - Yazılım Mühendisliği
+- Yetenekler: Roblox Studio, Unreal Engine, Java, C#, SQL, Web (HTML/CSS)
 
 ## Kullanılan Teknolojiler
 - React 18  
