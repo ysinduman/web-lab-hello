@@ -33,3 +33,4 @@ Tarayıcıda: http://localhost:5173
 #### Desktop (1280px)
 ![Desktop Screenshot](./src/screenshots/screenshot-desktop.png)
 
+
